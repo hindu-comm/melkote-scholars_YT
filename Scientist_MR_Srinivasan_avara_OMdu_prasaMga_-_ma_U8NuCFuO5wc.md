@@ -1,5 +1,5 @@
 +++
-title = "Scientist MR Srinivasan ಅವರ ಒಂದು ಪ್ರಸಂಗ - ಮಂತ್ರಗಳಿಗಿರುವ ಶಕ್ತಿ"
+title = "Scientist MR Srinivasan अवर ऒंदु प्रसंग - मंत्रगळिगिरुव शक्ति"
 unicode_script = "devanagari"
 +++
 

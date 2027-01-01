@@ -1,5 +1,5 @@
 +++
-title = "ಜಾತಿ ಗಣತಿ"
+title = "जाति गणति"
 unicode_script = "devanagari"
 +++
 

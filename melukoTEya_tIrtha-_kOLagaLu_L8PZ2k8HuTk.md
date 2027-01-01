@@ -1,5 +1,5 @@
 +++
-title = "ಮೇಲುಕೋಟೆಯ ತೀರ್ಥ- ಕೊಳಗಳು"
+title = "मेलुकोटॆय तीर्थ- कॊळगळु"
 unicode_script = "devanagari"
 +++
 

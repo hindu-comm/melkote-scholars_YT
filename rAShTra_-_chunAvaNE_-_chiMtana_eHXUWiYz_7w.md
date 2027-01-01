@@ -1,5 +1,5 @@
 +++
-title = "ರಾಷ್ಟ್ರ - ಚುನಾವಣೆ - ಚಿಂತನ"
+title = "राष्ट्र - चुनावणॆ - चिंतन"
 unicode_script = "devanagari"
 +++
 

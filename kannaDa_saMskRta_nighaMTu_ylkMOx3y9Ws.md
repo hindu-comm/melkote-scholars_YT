@@ -1,5 +1,5 @@
 +++
-title = "ಕನ್ನಡ ಸಂಸ್ಕೃತ ನಿಘಂಟು -"
+title = "कन्नड संस्कृत निघंटु -"
 unicode_script = "devanagari"
 +++
 

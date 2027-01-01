@@ -1,5 +1,5 @@
 +++
-title = "ಬೆಲೆ ಧಾರಣೆ - ಒಂದು ಅವಲೋಕನ"
+title = "बॆलॆ धारणॆ - ऒंदु अवलोकन"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "ಮೇಲುಕೋಟೆಯ ಅವಸ್ಥೆ - ಬಿನ್ನಹ"
+title = "मेलुकोटॆय अवस्थॆ - बिन्नह"
 unicode_script = "devanagari"
 +++
 

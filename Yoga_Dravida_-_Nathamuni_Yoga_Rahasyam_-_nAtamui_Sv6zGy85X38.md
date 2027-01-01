@@ -1,5 +1,5 @@
 +++
-title = "Yoga Dravida - Nathamuni Yoga Rahasyam  - நாதமுனி யோகம்"
+title = "Yoga Dravida - Nathamuni Yoga Rahasyam  - नादमुऩि योगम्"
 unicode_script = "devanagari"
 +++
 

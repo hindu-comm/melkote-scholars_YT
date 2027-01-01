@@ -1,5 +1,5 @@
 +++
-title = "ಗೀತಾ ಜಯಂತಿ - ವಿಶೇಷ"
+title = "गीता जयंति - विशेष"
 unicode_script = "devanagari"
 +++
 

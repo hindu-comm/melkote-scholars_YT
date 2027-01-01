@@ -1,5 +1,5 @@
 +++
-title = "ಮಹಾಭಾರತ ಯುದ್ಧ - ಕಾಲ"
+title = "महाभारत युद्ध - काल"
 unicode_script = "devanagari"
 +++
 

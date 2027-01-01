@@ -1,5 +1,5 @@
 +++
-title = "ಮಹಾಲಯ ಅಮಾವಾಸ್ಯೆ"
+title = "महालय अमावास्यॆ"
 unicode_script = "devanagari"
 +++
 

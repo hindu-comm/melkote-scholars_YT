@@ -1,5 +1,5 @@
 +++
-title = "ಗಜೇಂದ್ರ ಪೂಜೆ"
+title = "गजेंद्र पूजॆ"
 unicode_script = "devanagari"
 +++
 

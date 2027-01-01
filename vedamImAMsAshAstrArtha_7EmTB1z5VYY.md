@@ -1,5 +1,5 @@
 +++
-title = "ವೇದಮೀಮಾಂಸಾಶಾಸ್ತ್ರಾರ್ಥ"
+title = "वेदमीमांसाशास्त्रार्थ"
 unicode_script = "devanagari"
 +++
 

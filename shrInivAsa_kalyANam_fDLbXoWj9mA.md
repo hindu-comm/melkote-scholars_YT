@@ -1,5 +1,5 @@
 +++
-title = "ಶ್ರೀನಿವಾಸ ಕಲ್ಯಾಣಮ್"
+title = "श्रीनिवास कल्याणम्"
 unicode_script = "devanagari"
 +++
 

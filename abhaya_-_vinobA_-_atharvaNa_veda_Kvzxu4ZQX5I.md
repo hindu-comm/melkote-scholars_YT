@@ -1,5 +1,5 @@
 +++
-title = "ಅಭಯ - ವಿನೋಬಾ - ಅಥರ್ವಣ ವೇದ"
+title = "अभय - विनोबा - अथर्वण वेद"
 unicode_script = "devanagari"
 +++
 

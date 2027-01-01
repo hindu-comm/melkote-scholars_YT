@@ -1,5 +1,5 @@
 +++
-title = "Vijayanagara samrajya - ವಿಜಯನಗರಪತನದ ತಿಳಿಯದ ಒಂದು ದೃಷ್ಟಿಕೋನ"
+title = "Vijayanagara samrajya - विजयनगरपतनद तिळियद ऒंदु दृष्टिकोन"
 unicode_script = "devanagari"
 +++
 

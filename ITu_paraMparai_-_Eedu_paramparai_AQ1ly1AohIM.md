@@ -1,5 +1,5 @@
 +++
-title = "ஈடு பரம்பரை - Eedu paramparai"
+title = "ईडु परम्बरै - Eedu paramparai"
 unicode_script = "devanagari"
 +++
 

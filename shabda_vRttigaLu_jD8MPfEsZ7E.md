@@ -1,5 +1,5 @@
 +++
-title = "ಶಬ್ದ ವೃತ್ತಿಗಳು"
+title = "शब्द वृत्तिगळु"
 unicode_script = "devanagari"
 +++
 

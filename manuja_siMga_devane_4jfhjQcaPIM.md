@@ -1,5 +1,5 @@
 +++
-title = "ಮನುಜ ಸಿಂಗ ದೇವನೇ...!"
+title = "मनुज सिंग देवने...!"
 unicode_script = "devanagari"
 +++
 

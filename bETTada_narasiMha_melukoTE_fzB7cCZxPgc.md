@@ -1,5 +1,5 @@
 +++
-title = "ಬೆಟ್ಟದ ನರಸಿಂಹ  : ಮೇಲುಕೋಟೆ"
+title = "बॆट्टद नरसिंह  : मेलुकोटॆ"
 unicode_script = "devanagari"
 +++
 

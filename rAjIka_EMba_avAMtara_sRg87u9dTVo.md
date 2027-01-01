@@ -1,5 +1,5 @@
 +++
-title = "ರಾಜೀಕ ಎಂಬ ಅವಾಂತರ"
+title = "राजीक ऎंब अवांतर"
 unicode_script = "devanagari"
 +++
 

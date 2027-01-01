@@ -1,5 +1,5 @@
 +++
-title = "ಪವಿತ್ರೋತ್ಸವ - ಮೇಲುಕೋಟೆ"
+title = "पवित्रोत्सव - मेलुकोटॆ"
 unicode_script = "devanagari"
 +++
 

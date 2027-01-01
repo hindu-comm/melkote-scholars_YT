@@ -1,5 +1,5 @@
 +++
-title = "ರಾಮಾನುಜರ ರಾಮಶಕ್ತಿ"
+title = "रामानुजर रामशक्ति"
 unicode_script = "devanagari"
 +++
 

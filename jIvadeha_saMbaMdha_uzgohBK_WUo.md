@@ -1,5 +1,5 @@
 +++
-title = "ಜೀವದೇಹ ಸಂಬಂಧ"
+title = "जीवदेह संबंध"
 unicode_script = "devanagari"
 +++
 

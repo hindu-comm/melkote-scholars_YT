@@ -1,5 +1,5 @@
 +++
-title = "Hanuma jayanti - ಹನುಮ ಜಯಂತಿ"
+title = "Hanuma jayanti - हनुम जयंति"
 unicode_script = "devanagari"
 +++
 

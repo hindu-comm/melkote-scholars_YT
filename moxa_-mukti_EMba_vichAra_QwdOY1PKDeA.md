@@ -1,5 +1,5 @@
 +++
-title = "ಮೋಕ್ಷ -ಮುಕ್ತಿ ಎಂಬ ವಿಚಾರ"
+title = "मोक्ष -मुक्ति ऎंब विचार"
 unicode_script = "devanagari"
 +++
 

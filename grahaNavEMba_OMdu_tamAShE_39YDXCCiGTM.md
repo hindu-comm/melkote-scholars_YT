@@ -1,5 +1,5 @@
 +++
-title = "ಗ್ರಹಣವೆಂಬ ಒಂದು ತಮಾಷೆ"
+title = "ग्रहणवॆंब ऒंदु तमाषॆ"
 unicode_script = "devanagari"
 +++
 

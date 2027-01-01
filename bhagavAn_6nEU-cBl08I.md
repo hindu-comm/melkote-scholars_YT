@@ -1,5 +1,5 @@
 +++
-title = "ಭಗವಾನ್"
+title = "भगवान्"
 unicode_script = "devanagari"
 +++
 

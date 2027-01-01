@@ -1,5 +1,5 @@
 +++
-title = "Aryans Dravidians - Mlecchas  ಆರ್ಯ ಮ್ಲೇಚ್ಛ ದ್ರಾವಿಡರು - ಚಿಂತನ"
+title = "Aryans Dravidians - Mlecchas  आर्य म्लेच्छ द्राविडरु - चिंतन"
 unicode_script = "devanagari"
 +++
 
