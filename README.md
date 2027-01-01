@@ -3,11 +3,11 @@
 - **YouTube:** https://www.youtube.com/@melkotescholars7277
 - **Archive.org audio:** https://archive.org/details/melkote-scholars_YT
 - **Podcast RSS:** https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/auto-built-feeds/kn/melkote-scholars.rss
-- **Reliable transcripts archived:** **73** / **268** (see [MISSING.md](MISSING.md) for **195** pending ASR)
+- **Reliable transcripts archived:** **74** / **268** (see [MISSING.md](MISSING.md) for **194** pending ASR)
 
 ## Folders
 
 | Folder | Transcripts |
 |---|---:|
-| `.` | 73 |
+| `.` | 74 |
 

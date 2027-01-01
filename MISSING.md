@@ -1,6 +1,6 @@
 # Missing Transcripts — Melkote Scholars talks मेलुकोटे-विद्वद्-भाषणानि
 
-Videos/episodes lacking reliable YouTube transcripts (**195** missing out of **268** total; **73** archived).
+Videos/episodes lacking reliable YouTube transcripts (**194** missing out of **268** total; **74** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@melkotescholars7277
@@ -11,8 +11,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 | Reason | Count |
 |---|---:|
 | Garbled / hallucinated ASR | 6 |
-| Misdetected caption language | 158 |
-| Not fetched | 10 |
+| Misdetected caption language | 167 |
 | Transcripts disabled on YouTube | 21 |
 
 ## Garbled / hallucinated ASR (6)
@@ -24,7 +23,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `3MDw6jfMJQw` | - | - | [3MDw6jfMJQw](https://www.youtube.com/watch?v=3MDw6jfMJQw) — en: repeated token 'for'
 - [ ] `pHYPeCBhFUM` | - | - | [pHYPeCBhFUM](https://www.youtube.com/watch?v=pHYPeCBhFUM) — en: repeated token 'for'
 
-## Misdetected caption language (158)
+## Misdetected caption language (167)
 
 - [ ] `t8_vptumb6U` | - | 9:48 | [तिरुप्पावै मत्तु गीतॆय विशेष संबंध - रामानुज  - रामानुजा](https://www.youtube.com/watch?v=t8_vptumb6U) — available=[kn]
 - [ ] `GakEQLTUIdo` | - | 6:12 | [शंकॆ - ऎंदरेनु.. तर्क - विचारविमर्शॆ](https://www.youtube.com/watch?v=GakEQLTUIdo) — available=[kn]
@@ -53,6 +52,15 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `YV7ASVH1AT0` | - | 18:14 | [हदिनारु महाभागवतरु - भाग 2 - व्यासरु](https://www.youtube.com/watch?v=YV7ASVH1AT0) — available=[hi]
 - [ ] `aB1tG3953gM` | - | 21:35 | [हनूमता प्रोक्ता वेंकटेशस्तवराजः](https://www.youtube.com/watch?v=aB1tG3953gM) — available=[hi]
 - [ ] `dhM_ADoCw4M` | - | 28:05 | [नादब्रह्मोपासनम - Naada Brahma](https://www.youtube.com/watch?v=dhM_ADoCw4M) — available=[hi]
+- [ ] `_Uu8dPQK9gE` | - | 6:21 | [राज्य राष्ट्र प्रजॆगळ बग्गॆ ऒंदु चिंतनॆ](https://www.youtube.com/watch?v=_Uu8dPQK9gE) — available=[hi]
+- [ ] `Jd_aB89Ovh4` | - | 25:19 | [प्राचीन भारतद अळतॆ प्रमाणगळु](https://www.youtube.com/watch?v=Jd_aB89Ovh4) — available=[hi]
+- [ ] `Dmtvc6y_zQ0` | - | 15:33 | [तिरुमळिशै आळ्वारर विशेष चरित्रॆ - कन्नड नाडिन विशेषतॆ](https://www.youtube.com/watch?v=Dmtvc6y_zQ0) — available=[hi]
+- [ ] `JkYU1L8NqKI` | - | 7:35 | [संकरयुगदल्लि राष्ट्ररक्षणॆगॆ ऒंदु शिक्षण](https://www.youtube.com/watch?v=JkYU1L8NqKI) — available=[hi]
+- [ ] `m2Xs4aWjV88` | - | 6:37 | [सामान्य न्याय - विशेष न्याय](https://www.youtube.com/watch?v=m2Xs4aWjV88) — available=[hi]
+- [ ] `tsG-Rlww39E` | - | 8:24 | [93नॆय रामायण पारायण - राममंदिर निर्माण कैंकर्यपरर यादृच्छिक मिलन](https://www.youtube.com/watch?v=tsG-Rlww39E) — available=[ko]
+- [ ] `-7hR4osh5VA` | - | 19:33 | [मेलुकोटॆय राममंदिरगळु - कॆलवु दाखलॆगळु](https://www.youtube.com/watch?v=-7hR4osh5VA) — available=[hi]
+- [ ] `zPQqRvTlm1E` | - | 4:01 | [विजयनगर साम्राज्य मत्तु श्रीराम](https://www.youtube.com/watch?v=zPQqRvTlm1E) — available=[hi]
+- [ ] `f5M6-F39mns` | - | 11:25 | [श्रीराम धामगळु](https://www.youtube.com/watch?v=f5M6-F39mns) — available=[hi]
 - [ ] `d5nj4owMj7w` | - | 29:52 | [भारतवन्नु ऒग्गूडिसिदवरु](https://www.youtube.com/watch?v=d5nj4owMj7w) — available=[hi]
 - [ ] `LUwmx13Xy58` | - | 12:36 | [भव्य राम मंदिर निर्माण - राष्ट्र चिंतन - भाग 2](https://www.youtube.com/watch?v=LUwmx13Xy58) — available=[hi]
 - [ ] `11K3p1kacKQ` | - | 6:15 | [अखंड भारत ही रामराज्य - अयोध्या ही अखंड भारत की राजधानी](https://www.youtube.com/watch?v=11K3p1kacKQ) — available=[hi]
@@ -184,19 +192,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `iAnBoLhSG-M` | - | 16:03 | [शंकरभगवत्पादरु उपदेशिसिदुदु श्रीवैष्णव तत्ववे ?](https://www.youtube.com/watch?v=iAnBoLhSG-M) — available=[tr]
 - [ ] `mVKw8R8-rOc` | - | 1:21:50 | [Yadavagiri Maahaatmyam 2- Tamil  - By Sri Areyar Srirama Sharma Swami](https://www.youtube.com/watch?v=mVKw8R8-rOc) — available=[ro]
 - [ ] `joJpBnxoNkc` | - | - | [Vyasa - Tridandi Sanyasi](https://www.youtube.com/watch?v=joJpBnxoNkc) — available=[hi]
-
-## Not fetched (10)
-
-- [ ] `zpEtA_RiMbU` | - | - | [ऎम्बॆरुमाऩार् परमबद विषयम्](https://www.youtube.com/watch?v=zpEtA_RiMbU) — Raw caption JSON not fetched
-- [ ] `_Uu8dPQK9gE` | - | - | [राज्य राष्ट्र प्रजॆगळ बग्गॆ ऒंदु चिंतनॆ](https://www.youtube.com/watch?v=_Uu8dPQK9gE) — Raw caption JSON not fetched
-- [ ] `Jd_aB89Ovh4` | - | - | [प्राचीन भारतद अळतॆ प्रमाणगळु](https://www.youtube.com/watch?v=Jd_aB89Ovh4) — Raw caption JSON not fetched
-- [ ] `Dmtvc6y_zQ0` | - | - | [तिरुमळिशै आळ्वारर विशेष चरित्रॆ - कन्नड नाडिन विशेषतॆ](https://www.youtube.com/watch?v=Dmtvc6y_zQ0) — Raw caption JSON not fetched
-- [ ] `JkYU1L8NqKI` | - | - | [संकरयुगदल्लि राष्ट्ररक्षणॆगॆ ऒंदु शिक्षण](https://www.youtube.com/watch?v=JkYU1L8NqKI) — Raw caption JSON not fetched
-- [ ] `m2Xs4aWjV88` | - | - | [सामान्य न्याय - विशेष न्याय](https://www.youtube.com/watch?v=m2Xs4aWjV88) — Raw caption JSON not fetched
-- [ ] `tsG-Rlww39E` | - | - | [93नॆय रामायण पारायण - राममंदिर निर्माण कैंकर्यपरर यादृच्छिक मिलन](https://www.youtube.com/watch?v=tsG-Rlww39E) — Raw caption JSON not fetched
-- [ ] `-7hR4osh5VA` | - | - | [मेलुकोटॆय राममंदिरगळु - कॆलवु दाखलॆगळु](https://www.youtube.com/watch?v=-7hR4osh5VA) — Raw caption JSON not fetched
-- [ ] `zPQqRvTlm1E` | - | - | [विजयनगर साम्राज्य मत्तु श्रीराम](https://www.youtube.com/watch?v=zPQqRvTlm1E) — Raw caption JSON not fetched
-- [ ] `f5M6-F39mns` | - | - | [श्रीराम धामगळु](https://www.youtube.com/watch?v=f5M6-F39mns) — Raw caption JSON not fetched
 
 ## Transcripts disabled on YouTube (21)
 
