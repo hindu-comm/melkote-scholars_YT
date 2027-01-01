@@ -1,6 +1,6 @@
 # Missing Transcripts — Melkote Scholars talks मेलुकोटे-विद्वद्-भाषणानि
 
-Videos/episodes lacking reliable YouTube transcripts (**268** missing out of **268** total; **0** archived).
+Videos/episodes lacking reliable YouTube transcripts (**225** missing out of **268** total; **43** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@melkotescholars7277
@@ -10,59 +10,125 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Not fetched | 268 |
+| Garbled / hallucinated ASR | 5 |
+| Misdetected caption language | 101 |
+| Not fetched | 101 |
+| Transcripts disabled on YouTube | 18 |
 
-## Not fetched (268)
+## Garbled / hallucinated ASR (5)
 
-- [ ] `t8_vptumb6U` | - | - | [ತಿರುಪ್ಪಾವೈ ಮತ್ತು ಗೀತೆಯ ವಿಶೇಷ ಸಂಬಂಧ - ರಾಮಾನುಜ  - ರಾಮಾನುಜಾ](https://www.youtube.com/watch?v=t8_vptumb6U) — Raw caption JSON not fetched
-- [ ] `GakEQLTUIdo` | - | - | [ಶಂಕೆ - ಎಂದರೇನು.. ತರ್ಕ - ವಿಚಾರವಿಮರ್ಶೆ](https://www.youtube.com/watch?v=GakEQLTUIdo) — Raw caption JSON not fetched
-- [ ] `JM3sqcSEEl8` | - | - | [Mathura Vijayam - Kampanaraya charitam - Vijayanagara saamraajya. Accounts of Hindu valor](https://www.youtube.com/watch?v=JM3sqcSEEl8) — Raw caption JSON not fetched
-- [ ] `Mg1ltFJLm64` | - | - | [Skandhaavara - kandahar - Devichandragupta- Thiruppurangundram](https://www.youtube.com/watch?v=Mg1ltFJLm64) — Raw caption JSON not fetched
-- [ ] `Q4OODzn-I50` | - | - | [Manusmriti - Quotation in rajya sabha, what manusmriti actually says](https://www.youtube.com/watch?v=Q4OODzn-I50) — Raw caption JSON not fetched
-- [ ] `rLV_-oOAQew` | - | - | [Sanatanam -Samanvayam - Vyasar - Vivekanandar. Guru purnima](https://www.youtube.com/watch?v=rLV_-oOAQew) — Raw caption JSON not fetched
-- [ ] `NX_XaI5qPCA` | - | - | [ಮಹಾಭಿಷೇಕ - ನಂಜರಾಜ ವರ್ಮಾ - ಮುಮ್ಮಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್](https://www.youtube.com/watch?v=NX_XaI5qPCA) — Raw caption JSON not fetched
-- [ ] `Ux59wvY5gfs` | - | - | [ಮೇಲುಕೋಟೆ - ಕುರುಕ್ಷೇತ್ರದ ಅಕ್ಷಾಂಶ ರೇಖಾಂಶದ ಒಂದು ವಿಶೇಷ ಅಧ್ಯಯನ](https://www.youtube.com/watch?v=Ux59wvY5gfs) — Raw caption JSON not fetched
-- [ ] `sX9oH_LMtLY` | - | - | [Vijayanagara samrajya - ವಿಜಯನಗರಪತನದ ತಿಳಿಯದ ಒಂದು ದೃಷ್ಟಿಕೋನ](https://www.youtube.com/watch?v=sX9oH_LMtLY) — Raw caption JSON not fetched
-- [ ] `dJNnnF3KWzo` | - | - | [ಚಿಂತನ - ಸಾಂವಿಧಾನಿಕ ಹಕ್ಕು ಇದೆಯೇ?](https://www.youtube.com/watch?v=dJNnnF3KWzo) — Raw caption JSON not fetched
-- [ ] `9CpifmXtrp8` | - | - | [Hanuma jayanti - ಹನುಮ ಜಯಂತಿ](https://www.youtube.com/watch?v=9CpifmXtrp8) — Raw caption JSON not fetched
-- [ ] `QkrLXFKmVH8` | - | - | [ಸರ್ವಲೋಕಪ್ರಸಿದ್ಧ ವೇದಾಂತ ದೇಶಿಕರು - ತೂಪ್ಪುಲ್ ಪಿಳ್ಳೈ](https://www.youtube.com/watch?v=QkrLXFKmVH8) — Raw caption JSON not fetched
-- [ ] `RODQOCYmkbc` | - | - | [ನಂಜೀಯರ್ ಎಂಬ  ವೇದಾಂತದೇಶಿಕರು](https://www.youtube.com/watch?v=RODQOCYmkbc) — Raw caption JSON not fetched
-- [ ] `39YDXCCiGTM` | - | - | [ಗ್ರಹಣವೆಂಬ ಒಂದು ತಮಾಷೆ](https://www.youtube.com/watch?v=39YDXCCiGTM) — Raw caption JSON not fetched
-- [ ] `3y4hY_10Xrs` | - | - | [भारतश्रीनरेंद्रपंचकम्](https://www.youtube.com/watch?v=3y4hY_10Xrs) — Raw caption JSON not fetched
-- [ ] `1oG1xmstpfE` | - | - | [ಜಾತಿ ಗಣತಿ](https://www.youtube.com/watch?v=1oG1xmstpfE) — Raw caption JSON not fetched
-- [ ] `aCRDoDkpKuY` | - | - | [ದಸರಾ ಉತ್ಸವ - ಶಾಸ್ತ್ರೀಯವೇ - ವೇದಸಮ್ಮತವೇ](https://www.youtube.com/watch?v=aCRDoDkpKuY) — Raw caption JSON not fetched
-- [ ] `hkCvt3haBBc` | - | - | [ಮಹಾಲಯ ಅಮಾವಾಸ್ಯೆ](https://www.youtube.com/watch?v=hkCvt3haBBc) — Raw caption JSON not fetched
-- [ ] `qnazwpngsDM` | - | - | [ರಾಮಾನುಜರ ರಾಮಶಕ್ತಿ](https://www.youtube.com/watch?v=qnazwpngsDM) — Raw caption JSON not fetched
-- [ ] `sor8PoUNvak` | - | - | [ಪವಿತ್ರೋತ್ಸವ - ಮೇಲುಕೋಟೆ](https://www.youtube.com/watch?v=sor8PoUNvak) — Raw caption JSON not fetched
-- [ ] `U8NuCFuO5wc` | - | - | [Scientist MR Srinivasan ಅವರ ಒಂದು ಪ್ರಸಂಗ - ಮಂತ್ರಗಳಿಗಿರುವ ಶಕ್ತಿ](https://www.youtube.com/watch?v=U8NuCFuO5wc) — Raw caption JSON not fetched
-- [ ] `QwdOY1PKDeA` | - | - | [ಮೋಕ್ಷ -ಮುಕ್ತಿ ಎಂಬ ವಿಚಾರ](https://www.youtube.com/watch?v=QwdOY1PKDeA) — Raw caption JSON not fetched
-- [ ] `5tal-IfQx4w` | - | - | [ಭಗವದ್ಗೀತೆಯಲ್ಲಿನ ಜೀವಾತ್ಮಗಳ ವಿಚಾರವು](https://www.youtube.com/watch?v=5tal-IfQx4w) — Raw caption JSON not fetched
-- [ ] `54gcks7m3MA` | - | - | [ಗೀತೆಯ ಒಳ್ಳೆಯ ಇಪ್ಪತ್ತಾರು ..](https://www.youtube.com/watch?v=54gcks7m3MA) — Raw caption JSON not fetched
-- [ ] `mj93xSf0tZY` | - | - | [ಭಗವದ್ಗೀತೆಯಲ್ಲಿ ಕೃಷ್ಣಾರ್ಜುನರ ಹೆಸರುಗಳು](https://www.youtube.com/watch?v=mj93xSf0tZY) — Raw caption JSON not fetched
-- [ ] `9cFh0lPijkQ` | - | - | [ಶಿಷ್ಯಾರ್ಜನೆ - ರಾಮಾನುಜರ ಕಾಲದಿಂದ - ಕನ್ನಡ ನಾಡಿನ ವಿಶೇಷತೆ](https://www.youtube.com/watch?v=9cFh0lPijkQ) — Raw caption JSON not fetched
-- [ ] `EgSadF77vSo` | - | - | [ಮೇಲುಕೋಟೆ ವಿಗ್ರಹ - ಶಿಲ್ಪಗಳು](https://www.youtube.com/watch?v=EgSadF77vSo) — Raw caption JSON not fetched
-- [ ] `Lv2mtRotG28` | - | - | [ಮೇಲುಕೋಟೆಯ ಕೆಲವು ನಷ್ಟಗಳು](https://www.youtube.com/watch?v=Lv2mtRotG28) — Raw caption JSON not fetched
-- [ ] `izrRtFA4Ak4` | - | - | [रामानुजं तं मुनिमाश्रयेहं - by Areyar Srirama Sharma Swami..](https://www.youtube.com/watch?v=izrRtFA4Ak4) — Raw caption JSON not fetched
-- [ ] `UFfw9dxj6R8` | - | - | [ಶ್ರೀಮದ್ ಭಗವದ್ಗೀತೆಯಲ್ಲಿ ಹೇಳಿರುವ ಸಾಂಖ್ಯ ಯಾವುದು?](https://www.youtube.com/watch?v=UFfw9dxj6R8) — Raw caption JSON not fetched
-- [ ] `FbwW6-qQJR8` | - | - | [ಶ್ರೀಭಗವದ್ಗೀತೆಯಲ್ಲಿ ಓಂಕಾರಾರ್ಥ](https://www.youtube.com/watch?v=FbwW6-qQJR8) — Raw caption JSON not fetched
-- [ ] `R3EUXUNkEyM` | - | - | [ಶ್ರೀವೈಷ್ಣವ -ರಾಮಾನುಜೀಯ ಗುರುಪರಂಪರೆ](https://www.youtube.com/watch?v=R3EUXUNkEyM) — Raw caption JSON not fetched
-- [ ] `BMNVAj6atLE` | - | - | [ಶ್ರೀಮದ್ ಭಗವದ್ಗೀತೆ - ಶರಣಾಗತಿ](https://www.youtube.com/watch?v=BMNVAj6atLE) — Raw caption JSON not fetched
-- [ ] `KyW38CuOeKU` | - | - | [ಕುಲಶೇಖರ ಪ್ಪೆರುಮಾಳ್ - ಆಳ್ವಾರ್ - ವಿಶೇಷ](https://www.youtube.com/watch?v=KyW38CuOeKU) — Raw caption JSON not fetched
-- [ ] `rHVmDX-1x44` | - | - | [ರಾಮಾನುಜರು ವರ್ಣಾಶ್ರಮ ಧರ್ಮ ಉಲ್ಲಂಘಿಸಿ, ಅವೈದಿಕವಾದ ವೈಷ್ಣವ ದೀಕ್ಷೆ ಕೊಟ್ಟರೇ..?](https://www.youtube.com/watch?v=rHVmDX-1x44) — Raw caption JSON not fetched
-- [ ] `25d0ON0EAFU` | - | - | [ಭಕ್ತಿ -ಏರಿಳಿತಗಳು - ಕಾಶಿಯಲ್ಲಿ ಕೀರ್ತಿವರ್ಮನ ಮರು ಪಟ್ಟಾಭಿಷೇಕ ಮಾಡಿದ ಭಕ್ತಿ](https://www.youtube.com/watch?v=25d0ON0EAFU) — Raw caption JSON not fetched
-- [ ] `b1VY8SyTgYE` | - | - | [ಮಹಾಭಾರತ ಯುದ್ಧ - ಕಾಲ](https://www.youtube.com/watch?v=b1VY8SyTgYE) — Raw caption JSON not fetched
-- [ ] `bbikbIo3K_w` | - | - | [ವೈಷ್ಣವ ದೀಕ್ಷೆ - ವೈದಿಕವೇ..? ಅವೈದಿಕವೇ..?](https://www.youtube.com/watch?v=bbikbIo3K_w) — Raw caption JSON not fetched
-- [ ] `ylkMOx3y9Ws` | - | - | [ಕನ್ನಡ ಸಂಸ್ಕೃತ ನಿಘಂಟು -](https://www.youtube.com/watch?v=ylkMOx3y9Ws) — Raw caption JSON not fetched
-- [ ] `zHDaGq0HPiM` | - | - | [ಮೇಲುಕೋಟೆಯ ಉತ್ಸವಗಳು - ಆಳ್ವಾರ್ ಪರಮಪದ](https://www.youtube.com/watch?v=zHDaGq0HPiM) — Raw caption JSON not fetched
-- [ ] `_JxCnl62QUQ` | - | - | [ಅನ್ಯಾಯ ಪಂಚಕದಲ್ಲಿನ ಮೂರು ಕಥೆಗಳು](https://www.youtube.com/watch?v=_JxCnl62QUQ) — Raw caption JSON not fetched
-- [ ] `Bp5Q6obqmGM` | - | - | [ಪ್ರಜಾಪ್ರಭುತ್ವ - ರಾಜಪ್ರಭುತ್ವ](https://www.youtube.com/watch?v=Bp5Q6obqmGM) — Raw caption JSON not fetched
-- [ ] `FK1rVOv7yp4` | - | - | [ಏಸು ಕ್ರಿಸ್ತನೋ - ಈಶ್ವರ ಕೃಷ್ಣನೋ](https://www.youtube.com/watch?v=FK1rVOv7yp4) — Raw caption JSON not fetched
-- [ ] `7_9cDQYStA8` | - | - | [ಶಬ್ದ, ಪದ, ವಾಕ್ಯಗಳ ಸರಿ ಪ್ರಯೋಗ - ಸಂಸ್ಕೃತ - ಇತರೆ ಭಾಷೆಗಳು](https://www.youtube.com/watch?v=7_9cDQYStA8) — Raw caption JSON not fetched
-- [ ] `jD8MPfEsZ7E` | - | - | [ಶಬ್ದ ವೃತ್ತಿಗಳು](https://www.youtube.com/watch?v=jD8MPfEsZ7E) — Raw caption JSON not fetched
-- [ ] `u0zIgnyEuK4` | - | - | [ಗಜೇಂದ್ರ ಪೂಜೆ](https://www.youtube.com/watch?v=u0zIgnyEuK4) — Raw caption JSON not fetched
-- [ ] `4jfhjQcaPIM` | - | - | [ಮನುಜ ಸಿಂಗ ದೇವನೇ...!](https://www.youtube.com/watch?v=4jfhjQcaPIM) — Raw caption JSON not fetched
-- [ ] `fzB7cCZxPgc` | - | - | [ಬೆಟ್ಟದ ನರಸಿಂಹ  : ಮೇಲುಕೋಟೆ](https://www.youtube.com/watch?v=fzB7cCZxPgc) — Raw caption JSON not fetched
-- [ ] `s3m0DbpQ0Sc` | - | - | [Sribhaagavata Saptaaham Shaattumurai - Vizha](https://www.youtube.com/watch?v=s3m0DbpQ0Sc) — Raw caption JSON not fetched
+- [ ] `XxfPWFpRX_k` | - | - | [XxfPWFpRX_k](https://www.youtube.com/watch?v=XxfPWFpRX_k) — en: repeated token 'for'
+- [ ] `vhLi96TOHoc` | - | - | [vhLi96TOHoc](https://www.youtube.com/watch?v=vhLi96TOHoc) — en: repeated token 'for'
+- [ ] `eGgnuglDbM4` | - | - | [eGgnuglDbM4](https://www.youtube.com/watch?v=eGgnuglDbM4) — en: repeated token 'for'
+- [ ] `3MDw6jfMJQw` | - | - | [3MDw6jfMJQw](https://www.youtube.com/watch?v=3MDw6jfMJQw) — en: repeated token 'for'
+- [ ] `pHYPeCBhFUM` | - | - | [pHYPeCBhFUM](https://www.youtube.com/watch?v=pHYPeCBhFUM) — en: repeated token 'for'
+
+## Misdetected caption language (101)
+
+- [ ] `t8_vptumb6U` | - | 9:48 | [ತಿರುಪ್ಪಾವೈ ಮತ್ತು ಗೀತೆಯ ವಿಶೇಷ ಸಂಬಂಧ - ರಾಮಾನುಜ  - ರಾಮಾನುಜಾ](https://www.youtube.com/watch?v=t8_vptumb6U) — available=[kn]
+- [ ] `GakEQLTUIdo` | - | 6:12 | [ಶಂಕೆ - ಎಂದರೇನು.. ತರ್ಕ - ವಿಚಾರವಿಮರ್ಶೆ](https://www.youtube.com/watch?v=GakEQLTUIdo) — available=[kn]
+- [ ] `JM3sqcSEEl8` | - | 30:32 | [Mathura Vijayam - Kampanaraya charitam - Vijayanagara saamraajya. Accounts of Hindu valor](https://www.youtube.com/watch?v=JM3sqcSEEl8) — available=[kn]
+- [ ] `Mg1ltFJLm64` | - | 11:19 | [Skandhaavara - kandahar - Devichandragupta- Thiruppurangundram](https://www.youtube.com/watch?v=Mg1ltFJLm64) — available=[kn]
+- [ ] `Q4OODzn-I50` | - | 14:56 | [Manusmriti - Quotation in rajya sabha, what manusmriti actually says](https://www.youtube.com/watch?v=Q4OODzn-I50) — available=[kn]
+- [ ] `3y4hY_10Xrs` | - | 3:10 | [भारतश्रीनरेंद्रपंचकम्](https://www.youtube.com/watch?v=3y4hY_10Xrs) — available=[te]
+- [ ] `mj93xSf0tZY` | - | 2:52 | [ಭಗವದ್ಗೀತೆಯಲ್ಲಿ ಕೃಷ್ಣಾರ್ಜುನರ ಹೆಸರುಗಳು](https://www.youtube.com/watch?v=mj93xSf0tZY) — available=[te]
+- [ ] `izrRtFA4Ak4` | - | 24:57 | [रामानुजं तं मुनिमाश्रयेहं - by Areyar Srirama Sharma Swami..](https://www.youtube.com/watch?v=izrRtFA4Ak4) — available=[te]
+- [ ] `XlhO53kjKA8` | - | 18:26 | [வாடிகேசரி அழகிய மணவாள ஜீயர் -  புதுப்பேர் ஜீயர் -  அகராதி](https://www.youtube.com/watch?v=XlhO53kjKA8) — available=[hi]
+- [ ] `brmUlFD-12w` | - | 8:11 | [ಪ್ರಾಚೀನ ಇತಿಹಾಸ ಮೂಲಗಳು](https://www.youtube.com/watch?v=brmUlFD-12w) — available=[hi]
+- [ ] `auHOeAdLX6c` | - | 22:31 | [ಪರಮವೈದಿಕ ಸಿದ್ಧಾಂತ - ಶ್ರೀ ಸಂಪ್ರದಾಯ](https://www.youtube.com/watch?v=auHOeAdLX6c) — available=[hi]
+- [ ] `sBlHvl_DBss` | - | 14:46 | [ಪ್ರತಿತಂತ್ರ ಸಿದ್ಧಾಂತಗಳು - Pratitantra Siddhanta](https://www.youtube.com/watch?v=sBlHvl_DBss) — available=[hi]
+- [ ] `MDLEr0x7sF4` | - | 2:51 | [ಹನುಮ - ಗೋಕರ್ಣ - ವಿಜಯನಗರ](https://www.youtube.com/watch?v=MDLEr0x7sF4) — available=[hi]
+- [ ] `0qRN927b1kw` | - | 33:21 | [ರಾಮಾನುಜಾಚಾರ್ಯರ ನೀತಿಮಾರ್ಗ  - Ramanujacharya's Neeti](https://www.youtube.com/watch?v=0qRN927b1kw) — available=[hi]
+- [ ] `3KRGCyreP70` | - | 12:03 | [ಆಂಜನೇಯನ ಹುಟ್ಟು - Anjaneyana Huttu](https://www.youtube.com/watch?v=3KRGCyreP70) — available=[hi]
+- [ ] `FDGZ7C1PdhM` | - | 26:41 | [ದ್ರೌಪದಿಯ ಶರಣಾಗತಿ - Droupadiya Sharanaagati](https://www.youtube.com/watch?v=FDGZ7C1PdhM) — available=[hi]
+- [ ] `3_0GaTpw4gk` | - | 19:31 | [Bhaashantara  -  Lipyantaragalu](https://www.youtube.com/watch?v=3_0GaTpw4gk) — available=[hi]
+- [ ] `kz7ECM_Ho-0` | - | 10:11 | [Ramanujara Taatvika Samaanate  -  Bhaashaa Chamatkaara](https://www.youtube.com/watch?v=kz7ECM_Ho-0) — available=[hi]
+- [ ] `dWW9PQEBL5s` | - | 9:01 | [Acharya Traya - Shakti Traya - Kannada Naadu](https://www.youtube.com/watch?v=dWW9PQEBL5s) — available=[hi]
+- [ ] `ey4--5uXSjY` | - | 4:41 | [ಅನುಬಂಧ ಚತುಷ್ಟಯ - ರಾಷ್ಟ್ರಕ್ಕಾಗಿ ಒಂದು ನಲ್ನುಡಿ  - ಸ್ವಾಮಿ ವೀ. ರಂ. ವರದರಾಜಯ್ಯಂಗಾರ್ಯರಿಂದ](https://www.youtube.com/watch?v=ey4--5uXSjY) — available=[ko]
+- [ ] `Og3EByEcLm4` | - | 4:50 | [ರಾಮಾನುಜ ದರ್ಶನ -  ಈಗಿನ ಆಚರಣೆಗಳು  - Opinion on Defaming Brahmins (Srivaishnavas) in films](https://www.youtube.com/watch?v=Og3EByEcLm4) — available=[hi]
+- [ ] `93eM0cveQfU` | - | 3:47 | [ಕಲ್ಲು ಸಕ್ಕರೆ.. ? ಮೇಲ್ಗೋಟೆಯ ಒಂದು ಕಲ್ಲಿನ ಚರಿತ್ರೆ ಪಾರ್ಟ್ ವನ್](https://www.youtube.com/watch?v=93eM0cveQfU) — available=[hi]
+- [ ] `Dv9qBRI-1T4` | - | 4:49 | [ಕಲ್ಲು ಸಕ್ಕರೆ ಪಾರ್ಟ್ 2. ಕಲ್ಔಷಧಿ..!](https://www.youtube.com/watch?v=Dv9qBRI-1T4) — available=[hi]
+- [ ] `xKIwtv4Gt0Y` | - | 5:48 | [ಶ್ರಾವಣ ಸಂದೇಶ - Kannada](https://www.youtube.com/watch?v=xKIwtv4Gt0Y) — available=[hi]
+- [ ] `NumEEZO5tkQ` | - | 23:54 | [ಪ್ರಶ್ನೆ - ಆರ ದರ್ಶನ..?  ಉತ್ತರ - आर दर्शन । Part 2](https://www.youtube.com/watch?v=NumEEZO5tkQ) — available=[hi]
+- [ ] `n4JiMjVAU0s` | - | 25:36 | [ಆರ ದರ್ಶನ..?  ಉತ್ತರ - आर दर्शन । Part 1](https://www.youtube.com/watch?v=n4JiMjVAU0s) — available=[hi]
+- [ ] `Af-AA3AqMHY` | - | 13:07 | [ಪ್ರಶ್ನೆ - ಆರ ದರ್ಶನ..?  ಉತ್ತರ - आर दर्शन । Part 3](https://www.youtube.com/watch?v=Af-AA3AqMHY) — available=[hi]
+- [ ] `DuZiEVXS--s` | - | 3:34 | [Heartly Message To Travancore Maharaja](https://www.youtube.com/watch?v=DuZiEVXS--s) — available=[hi]
+- [ ] `VJ9Ayrhlba8` | - | 44:14 | [ಆಪತ್ಕಾಲ - ಶವಸಂಸ್ಕಾರ - ಮೇಲುಕೋಟೆಯ ಪ್ಲೇಗ್ ನ ದಾರುಣ  ಇತಿಹಾಸ.-](https://www.youtube.com/watch?v=VJ9Ayrhlba8) — available=[hi]
+- [ ] `t5IauCt2WQM` | - | 1:09:03 | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम् -पञ्चमः - अन्तिमोभागः](https://www.youtube.com/watch?v=t5IauCt2WQM) — available=[hi]
+- [ ] `Ha9Qv3BdcLw` | - | 13:06 | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम् -चतुर्थः भागः](https://www.youtube.com/watch?v=Ha9Qv3BdcLw) — available=[hi]
+- [ ] `_r6LPwC8SIQ` | - | 12:56 | [Madhurakavi Manam - Tamil](https://www.youtube.com/watch?v=_r6LPwC8SIQ) — available=[hi]
+- [ ] `P7WU09f1-6o` | - | 6:08 | [Solution for Corona in 1914 - Tamil and Kannada](https://www.youtube.com/watch?v=P7WU09f1-6o) — available=[hi]
+- [ ] `KsPmrc1q5Io` | - | 44:23 | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम् - तृतीयः भागः  अपि च श्री सुदर्शन स्वामिनः प्रमुख विषयः](https://www.youtube.com/watch?v=KsPmrc1q5Io) — available=[hi]
+- [ ] `p5O7bEIEeT4` | - | 15:02 | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम्  - द्वितीयः भागः](https://www.youtube.com/watch?v=p5O7bEIEeT4) — available=[hi]
+- [ ] `tMxbxWVPCCU` | - | 35:51 | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम्  - प्रथमः भागः](https://www.youtube.com/watch?v=tMxbxWVPCCU) — available=[hi]
+- [ ] `FnPV710C8zc` | - | 43:28 | [பெருமாள் பல அவதாரங்களை எழுப்பியுள்ளார். தசாவதாராவுக்கு மட்டும் ஏன் மிகவும் முக்கியமானது?](https://www.youtube.com/watch?v=FnPV710C8zc) — available=[hi]
+- [ ] `F9FmgHiqYvw` | - | 1:12:37 | [ಹಯಗ್ರೀವಾಷ್ಟೋತ್ತರ ಸ್ತೋತ್ರ ವ್ಯಾಖ್ಯಾನಕ್ಕೆ ಉಪೋದ್ಘಾತ.-ಹಾಗೂ  ಒಂದೇ  ಶೀರ್ಷಿಕೆಗೆ ಸಿಲುಕದ ಮತ್ತಿನ್ನಷ್ಟು ವಿಷಯಗಳು](https://www.youtube.com/watch?v=F9FmgHiqYvw) — available=[tr]
+- [ ] `ZQN5O2bNEqU` | - | 17:09 | [Continuation of the Upanyasam  organised by Yatiraja Mutt on Manavala Mamunigal](https://www.youtube.com/watch?v=ZQN5O2bNEqU) — available=[hi]
+- [ ] `JxEwV-40yI8` | - | 35:16 | [Pallavotsavam Vaibhavam  - And a curious Charitram](https://www.youtube.com/watch?v=JxEwV-40yI8) — available=[hi]
+- [ ] `iF8s8V3T9Co` | - | 1:07:50 | [ಯಾವುದು ವಿದ್ಯೆ..? ಹೆಡ್ಡನಿಗೆ ವಿದ್ಯೆ ಬರುವ ದಾರಿ? -  ಹಯಗ್ರೀವ ಚರಿತ್ರೆ (ಹಯಗ್ರೀವ ಹರಟೆ..!)](https://www.youtube.com/watch?v=iF8s8V3T9Co) — available=[hi]
+- [ ] `itWmvQuzAvo` | - | 40:17 | [Dhaati Panchakam - part 3](https://www.youtube.com/watch?v=itWmvQuzAvo) — available=[hi]
+- [ ] `CGp8U-2gEww` | - | 28:30 | [Dhaati Panchakam - Part 2](https://www.youtube.com/watch?v=CGp8U-2gEww) — available=[hi]
+- [ ] `1lvnmFH-SA4` | - | 37:05 | [Sri Ramanuja Mission - Writeup in Sanskrit](https://www.youtube.com/watch?v=1lvnmFH-SA4) — available=[hi]
+- [ ] `esh-snLvWFQ` | - | 4:01 | [Kalighoshah Kalki Goshaha](https://www.youtube.com/watch?v=esh-snLvWFQ) — available=[hi]
+- [ ] `ZvKBlu_f9iU` | - | 8:19 | [Did Rama Really Take Everyone To Vaikuntha ? did he really go there?](https://www.youtube.com/watch?v=ZvKBlu_f9iU) — available=[hi]
+- [ ] `SL5FVG2aTO0` | - | 1:12:07 | [Srimad Rangam Jayatu Paramam  - Jeeyar's title Deshika Deshikan](https://www.youtube.com/watch?v=SL5FVG2aTO0) — available=[hi]
+- [ ] `pUWzgpENNyY` | - | 11:57 | [Manavalamamuni  Mantravadam  - 1](https://www.youtube.com/watch?v=pUWzgpENNyY) — available=[hi]
+- [ ] `-uzlz4V9tH4` | - | 8:13 | [Manavalamamuni - Mantravadam  Part 2](https://www.youtube.com/watch?v=-uzlz4V9tH4) — available=[hi]
+- [ ] `6-OBmEDOwOw` | - | 25:38 | [பழம் - தோல் - ரசம் - Fruit - Skin and Juice](https://www.youtube.com/watch?v=6-OBmEDOwOw) — available=[hi]
+- [ ] `hzhELA5u65k` | - | 10:30 | [Kamalamani Malai - தாமரை விதைகள் ஆபரணம்](https://www.youtube.com/watch?v=hzhELA5u65k) — available=[hi]
+- [ ] `bQvQobitPmo` | - | 17:01 | [संस्कृतसाहित्यस्य अलंकारशास्त्रम - काव्यशास्त्रं - कश्चन विषयः ।](https://www.youtube.com/watch?v=bQvQobitPmo) — available=[hi]
+- [ ] `gnsRYK8bvdU` | - | 18:26 | [Sahasranaamatatvam](https://www.youtube.com/watch?v=gnsRYK8bvdU) — available=[hi]
+- [ ] `FM47J9cR8ss` | - | 5:49 | [कोरोना व्युत्पत्तिः - राष्ट्रशासनम - Corona Vyutpattih](https://www.youtube.com/watch?v=FM47J9cR8ss) — available=[hi]
+- [ ] `_73H0awVOwM` | - | 3:02 | [Poonaikki Ettanai Kaal...?](https://www.youtube.com/watch?v=_73H0awVOwM) — available=[hi]
+- [ ] `pBUU7veeRlI` | - | 4:47 | [Corona Hindi Ghajal](https://www.youtube.com/watch?v=pBUU7veeRlI) — available=[hi]
+- [ ] `Y1mgGorJfe8` | - | 32:20 | [ಗೋಷ್ಠಿ ರಾಗ - ಯದುಕುಲ ಕಾಂಭೋದಿ](https://www.youtube.com/watch?v=Y1mgGorJfe8) — available=[hi]
+- [ ] `6rogdpaAljA` | - | 17:18 | [Chellappillai - Koil manavaala maamunigal](https://www.youtube.com/watch?v=6rogdpaAljA) — available=[hi]
+- [ ] `2Do87NCPDGg` | - | 6:43 | [Yatindrapravanargal - Naagam teduhira nidhi](https://www.youtube.com/watch?v=2Do87NCPDGg) — available=[hi]
+- [ ] `M7kPexDwpuw` | - | 14:36 | [Srivaishnavanukku Mukhyamaanadu](https://www.youtube.com/watch?v=M7kPexDwpuw) — available=[hi]
+- [ ] `ZwOMB9p2wy4` | - | 14:57 | [Sri Bhashyattil - Shaarve Tavanerikku](https://www.youtube.com/watch?v=ZwOMB9p2wy4) — available=[hi]
+- [ ] `M8OJmTWuEZE` | - | 6:57 | [ಎರಡು ಹಿಂದಾಯಿತು ಒಂದು ಮುಂದಾಯಿತು  - ಹೊಸನೀರು ಬಂದು ಹಳೆಯನೀರು ಹೋಯಿತು](https://www.youtube.com/watch?v=M8OJmTWuEZE) — available=[hi]
+- [ ] `0XMRx0XxQcM` | - | 2:34 | [श्रीरामशर्मास्वामिनः विरचितं नारायणपञ्चकं](https://www.youtube.com/watch?v=0XMRx0XxQcM) — available=[hi]
+- [ ] `DAQhZ9TMuo8` | - | 25:13 | [ಯಾರು ಯಾರು ಶ್ರೀವೈಷ್ಣವರಾಗಬಯಸುವಿರಿ ?](https://www.youtube.com/watch?v=DAQhZ9TMuo8) — available=[hi]
+- [ ] `Kzcm3WMuxzc` | - | 45:55 | [ಶ್ರೀ ಮಣವಾಳ ಮಾಮುನಿಗಳ ಜೀವನವೃತ್ತ - ವ್ಯಕ್ತಿ ಚಿತ್ರಣ](https://www.youtube.com/watch?v=Kzcm3WMuxzc) — available=[hi]
+- [ ] `DfjvQ8ZyYDU` | - | 14:20 | [ಕೋಯಿಲ್ ಮಣವಾಳಮಾಮುನಿಗಳ ಪರಿಚಯ -  ಭೂಮಿಕೆ](https://www.youtube.com/watch?v=DfjvQ8ZyYDU) — available=[hi]
+- [ ] `RHpAXoqdDh8` | - | 46:47 | [ಭಗವದ್ರಾಮಾನುಜಾಚಾರ್ಯರ ಚರಿತ್ರೆಯ ಪ್ರಮುಖ ಅಂಶಗಳು.](https://www.youtube.com/watch?v=RHpAXoqdDh8) — available=[tr]
+- [ ] `A1AKThQyqGo` | - | 29:29 | [ನಾಮಮಂತ್ರ ವಿಜ್ಞಾನ  - ಪರಿಶಿಷ್ಟದ ರೀತಿಯಲ್ಲಿ ಕೊನೆಯ ಮಾತು](https://www.youtube.com/watch?v=A1AKThQyqGo) — available=[hi]
+- [ ] `hvDxW3v7uUU` | - | 22:05 | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 4](https://www.youtube.com/watch?v=hvDxW3v7uUU) — available=[hi]
+- [ ] `vZtlavbtGEo` | - | 23:08 | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 3](https://www.youtube.com/watch?v=vZtlavbtGEo) — available=[hi]
+- [ ] `IPb5wTII6gI` | - | 23:08 | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 2](https://www.youtube.com/watch?v=IPb5wTII6gI) — available=[hi]
+- [ ] `CAF5XctThy8` | - | 23:09 | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 1](https://www.youtube.com/watch?v=CAF5XctThy8) — available=[hi]
+- [ ] `XA8BwgUZiHw` | - | 22:41 | [ಕಾಶ್ಮೀರದ ಶಾರದಾಪೀಠವನ್ನು ಪುನರ್ಪ್ರತಿಷ್ಠೆ ಮಾಡಿದರೆ?  - A solution for Kashmir](https://www.youtube.com/watch?v=XA8BwgUZiHw) — available=[hi]
+- [ ] `71rxCcwGQwQ` | - | 19:46 | [ನಮ್ಮ ಯಗ್ಗಮ್ಮನ  (ಯದುಗಿರಿಯಮ್ಮನ)  ಒಂದು ವಿಶೇಷ ಶ್ಲೋಕಾರ್ಥ - யதுகிரி நாச்சியார் - ஒரு சிறப்பு ஸ்லோகம்](https://www.youtube.com/watch?v=71rxCcwGQwQ) — available=[hi]
+- [ ] `m5lh_Poitog` | - | 34:59 | [बाली द्वीप लब्धम्  - अक्षर रामायणं  - ಇಂಡೋನೇಶಿಯಾದ ಬಾಲೀ ದ್ವೀಪದಲ್ಲಿ ಸಿಕ್ಕ ಅಕ್ಷರ ರಾಮಾಯಣ](https://www.youtube.com/watch?v=m5lh_Poitog) — available=[hi]
+- [ ] `yKKB91azZB0` | - | 18:35 | [धर्म सूक्ष्म  - ಬ್ರಾಹ್ಮಣರು ಗಮನಿಸಬೇಕಾದ ಒಂದು ಧರ್ಮ ಸೂಕ್ಷ್ಮ](https://www.youtube.com/watch?v=yKKB91azZB0) — available=[hi]
+- [ ] `YZCFoX3CFpM` | - | 1:02:32 | [Vaachanam -  नाममन्त्र विज्ञानं (of Vishnu Sahasranamam Writtern By Areyar Swamy)](https://www.youtube.com/watch?v=YZCFoX3CFpM) — available=[hi]
+- [ ] `JhaZgTKP1rY` | - | 22:19 | [ಕೋರೋನಾ ಲಾವಣಿ - Corona Lavani -](https://www.youtube.com/watch?v=JhaZgTKP1rY) — available=[hi]
+- [ ] `PH1z-Lg6gK0` | - | 47:43 | [ಸಂಸ್ಕೃತದಲ್ಲಿ ಹಿತ್ತಲ ಸಾಹಿತ್ಯ  -  ಕಗ್ಗದ ಗುಂಡಪ್ಪನವರೊಂದಿಗಿನ ಸನ್ನಿವೇಶ - ಅನಂತಮೂರ್ತಿಗೆ ಪತ್ರ](https://www.youtube.com/watch?v=PH1z-Lg6gK0) — available=[hi]
+- [ ] `Ol1EvjH8eBg` | - | 1:15:32 | [Praarthana Panchakam - Saaram -  பிரார்த்தனா பஞ்சகம் - பொருள் -  ಪ್ರಾರ್ಥನಾ ಪಂಚಕ ಸಾರ](https://www.youtube.com/watch?v=Ol1EvjH8eBg) — available=[hi]
+- [ ] `jOQZ94nKgXg` | - | 24:44 | [ಆಚಾರ್ಯ ಲಕ್ಷಣ  - Acharya Lakshana - Kannada](https://www.youtube.com/watch?v=jOQZ94nKgXg) — available=[tr]
+- [ ] `RVPEURISdHI` | - | 2:00 | [Introduction -  नाममन्त्र विज्ञानं (of Vishnu Sahasranamam Writtern By Areyar Swamy)](https://www.youtube.com/watch?v=RVPEURISdHI) — available=[hi]
+- [ ] `VH3SdosKrAA` | - | 11:07 | [ಏಕಾಂಗಿ ನಾನಲ್ಲ- ಏಕಾಂತವೆನಗಿಲ್ಲ - ಲೋಕನಾಯಕ ಎನ್ನ ಹೃದಯದೊಳಿರಲು](https://www.youtube.com/watch?v=VH3SdosKrAA) — available=[hi]
+- [ ] `-i8FSjSeIsg` | - | 54:25 | [Yaadavagiri Maahaatmyam - 11 - Tamil](https://www.youtube.com/watch?v=-i8FSjSeIsg) — available=[hi]
+- [ ] `yacodHO8gGA` | - | 16:35 | [Maharaja Jayachamendra Wodeyar's Guru - Periya Swami Tirumalacharys's Lessons -  Anyaya Panchakam](https://www.youtube.com/watch?v=yacodHO8gGA) — available=[tr]
+- [ ] `bt6YuV641_c` | - | 0:43 | [Who is Bhagavan Vedavyasa Maharshi? Watch - tamil](https://www.youtube.com/watch?v=bt6YuV641_c) — available=[tr]
+- [ ] `qM8b5JkOaM4` | - | 56:23 | [Yaadavagiri Maahaatmyam  - 10 - Tamil](https://www.youtube.com/watch?v=qM8b5JkOaM4) — available=[hi]
+- [ ] `Ga-5rzKznmk` | - | 40:28 | [ರಾಮಾನುಜಾಚಾರ್ಯರ ಕೊನೆಯ ಮಾತುಗಳು - ಮಣವಾಳ ಮಾಮುನಿಗಳ ತಿರುನಾರಾಣಪುರದ ನಿಷ್ಠೆ ಮತ್ತು ದೇಶಿಕರ ಜೊತೆಗಿನ ಸಂಬಂಧ](https://www.youtube.com/watch?v=Ga-5rzKznmk) — available=[hi]
+- [ ] `Fyhvvz-br7s` | - | 1:27:36 | [Yaadavagiri Maahaatmyam  - 9 - Tamil](https://www.youtube.com/watch?v=Fyhvvz-br7s) — available=[hi]
+- [ ] `0mJlhDhcqh4` | - | 8:26 | [Sanskrit's influence on Regional Languages - in Sanskrit](https://www.youtube.com/watch?v=0mJlhDhcqh4) — available=[hi]
+- [ ] `AJ_MhjHvp6c` | - | 3:48 | [Srivaishnava Rahasya Trayam](https://www.youtube.com/watch?v=AJ_MhjHvp6c) — available=[tr]
+- [ ] `8Iy4tchIsbA` | - | 36:09 | [ಕಾಫಿಯಿಂದೆತ್ತಲಿಗೋ ..!   - ಯದುಗಿರಿಕಾಫಿಚರಿತಂ -  यदुगिरिकाफिचरितं - யதுகிரி காப்பி வரலாறு](https://www.youtube.com/watch?v=8Iy4tchIsbA) — available=[hi]
+- [ ] `2yGLEX_TS7M` | - | 3:23 | [ತಿರುಮಂತ್ರ - ಪ್ರಾಣಾಯಾಮ ಪದ್ಧತಿ](https://www.youtube.com/watch?v=2yGLEX_TS7M) — available=[hi]
+- [ ] `8lPQhmmG55Y` | - | 9:04 | [Prashnottara maalikaa - Prapatti in bhagavadgeetaa](https://www.youtube.com/watch?v=8lPQhmmG55Y) — available=[hi]
+- [ ] `jrbWUoTP1aw` | - | 1:18:40 | [Yaadavagiri Maahaatmyam  8 - Tamil](https://www.youtube.com/watch?v=jrbWUoTP1aw) — available=[hi]
+- [ ] `j7WIJNOhVWk` | - | 16:34 | [ನಾವೇ ಬ್ರಾಹ್ಮಣರು - ನಾವೂ ಬ್ರಾಹ್ಮಣರು](https://www.youtube.com/watch?v=j7WIJNOhVWk) — available=[tr]
+- [ ] `g06wda37kQQ` | - | 3:51 | [ಅಯ್ಯೋ ಪಾಪ - ತಬ್ಬಲಿ(ಕಿ)ಗಳು. ಒಂದು ಚಿಕ್ಕ ಲೇಖನ.  -](https://www.youtube.com/watch?v=g06wda37kQQ) — available=[tr]
+- [ ] `b09qrXefBaU` | - | 12:47 | [ಇರುವುದು ಒಬ್ಬನೇ ಭಗವಂತನು - Tamil - Bhagavaan iruppathu oruvane](https://www.youtube.com/watch?v=b09qrXefBaU) — available=[tr]
+- [ ] `iAnBoLhSG-M` | - | 16:03 | [ಶಂಕರಭಗವತ್ಪಾದರು ಉಪದೇಶಿಸಿದುದು ಶ್ರೀವೈಷ್ಣವ ತತ್ವವೇ ?](https://www.youtube.com/watch?v=iAnBoLhSG-M) — available=[tr]
+- [ ] `mVKw8R8-rOc` | - | 1:21:50 | [Yadavagiri Maahaatmyam 2- Tamil  - By Sri Areyar Srirama Sharma Swami](https://www.youtube.com/watch?v=mVKw8R8-rOc) — available=[ro]
+- [ ] `joJpBnxoNkc` | - | - | [Vyasa - Tridandi Sanyasi](https://www.youtube.com/watch?v=joJpBnxoNkc) — available=[hi]
+
+## Not fetched (101)
+
 - [ ] `Y2nSt7t0PVE` | - | - | [ಗೀತಾ ಜಯಂತಿ - ವಿಶೇಷ](https://www.youtube.com/watch?v=Y2nSt7t0PVE) — Raw caption JSON not fetched
 - [ ] `ENksrKbrA6Q` | - | - | [ತುಳಸಿ -ನಲ್ಲಿಕಾಯಿ -  ಕಾವೇರಿ - ಅರ್ಧಗಂಗೆ](https://www.youtube.com/watch?v=ENksrKbrA6Q) — Raw caption JSON not fetched
 - [ ] `orjH_hDgnX4` | - | - | [ಭಾಗವತಸಪ್ತಾಹಕ್ಕೆ ಕೆಲವು ನಿಯಮಗಳು](https://www.youtube.com/watch?v=orjH_hDgnX4) — Raw caption JSON not fetched
@@ -164,122 +230,25 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `Sz85-nTp0YE` | - | - | [अद्वैतविद्याविजयम् book release function](https://www.youtube.com/watch?v=Sz85-nTp0YE) — Raw caption JSON not fetched
 - [ ] `FpNgt1--sb8` | - | - | [ದ್ರಾವಿಡ ವೇದಕ್ಕೆ ಯಾಜ್ಞವಲ್ಕ್ಯರ ಪ್ರಮಾಣ](https://www.youtube.com/watch?v=FpNgt1--sb8) — Raw caption JSON not fetched
 - [ ] `-CFfGAEcfrw` | - | - | [ಎಲ್ಲರೂ ಮಾನ್ಯ ಮಾಡುವಂತಹುದು.  प्रायो लोकानुसारात् ...  सर्व सम्माननार्हम्](https://www.youtube.com/watch?v=-CFfGAEcfrw) — Raw caption JSON not fetched
-- [ ] `XlhO53kjKA8` | - | - | [வாடிகேசரி அழகிய மணவாள ஜீயர் -  புதுப்பேர் ஜீயர் -  அகராதி](https://www.youtube.com/watch?v=XlhO53kjKA8) — Raw caption JSON not fetched
-- [ ] `brmUlFD-12w` | - | - | [ಪ್ರಾಚೀನ ಇತಿಹಾಸ ಮೂಲಗಳು](https://www.youtube.com/watch?v=brmUlFD-12w) — Raw caption JSON not fetched
-- [ ] `auHOeAdLX6c` | - | - | [ಪರಮವೈದಿಕ ಸಿದ್ಧಾಂತ - ಶ್ರೀ ಸಂಪ್ರದಾಯ](https://www.youtube.com/watch?v=auHOeAdLX6c) — Raw caption JSON not fetched
-- [ ] `sBlHvl_DBss` | - | - | [ಪ್ರತಿತಂತ್ರ ಸಿದ್ಧಾಂತಗಳು - Pratitantra Siddhanta](https://www.youtube.com/watch?v=sBlHvl_DBss) — Raw caption JSON not fetched
-- [ ] `MDLEr0x7sF4` | - | - | [ಹನುಮ - ಗೋಕರ್ಣ - ವಿಜಯನಗರ](https://www.youtube.com/watch?v=MDLEr0x7sF4) — Raw caption JSON not fetched
-- [ ] `0qRN927b1kw` | - | - | [ರಾಮಾನುಜಾಚಾರ್ಯರ ನೀತಿಮಾರ್ಗ  - Ramanujacharya's Neeti](https://www.youtube.com/watch?v=0qRN927b1kw) — Raw caption JSON not fetched
-- [ ] `3KRGCyreP70` | - | - | [ಆಂಜನೇಯನ ಹುಟ್ಟು - Anjaneyana Huttu](https://www.youtube.com/watch?v=3KRGCyreP70) — Raw caption JSON not fetched
-- [ ] `FDGZ7C1PdhM` | - | - | [ದ್ರೌಪದಿಯ ಶರಣಾಗತಿ - Droupadiya Sharanaagati](https://www.youtube.com/watch?v=FDGZ7C1PdhM) — Raw caption JSON not fetched
-- [ ] `3_0GaTpw4gk` | - | - | [Bhaashantara  -  Lipyantaragalu](https://www.youtube.com/watch?v=3_0GaTpw4gk) — Raw caption JSON not fetched
-- [ ] `kz7ECM_Ho-0` | - | - | [Ramanujara Taatvika Samaanate  -  Bhaashaa Chamatkaara](https://www.youtube.com/watch?v=kz7ECM_Ho-0) — Raw caption JSON not fetched
-- [ ] `dWW9PQEBL5s` | - | - | [Acharya Traya - Shakti Traya - Kannada Naadu](https://www.youtube.com/watch?v=dWW9PQEBL5s) — Raw caption JSON not fetched
-- [ ] `ey4--5uXSjY` | - | - | [ಅನುಬಂಧ ಚತುಷ್ಟಯ - ರಾಷ್ಟ್ರಕ್ಕಾಗಿ ಒಂದು ನಲ್ನುಡಿ  - ಸ್ವಾಮಿ ವೀ. ರಂ. ವರದರಾಜಯ್ಯಂಗಾರ್ಯರಿಂದ](https://www.youtube.com/watch?v=ey4--5uXSjY) — Raw caption JSON not fetched
-- [ ] `Og3EByEcLm4` | - | - | [ರಾಮಾನುಜ ದರ್ಶನ -  ಈಗಿನ ಆಚರಣೆಗಳು  - Opinion on Defaming Brahmins (Srivaishnavas) in films](https://www.youtube.com/watch?v=Og3EByEcLm4) — Raw caption JSON not fetched
-- [ ] `93eM0cveQfU` | - | - | [ಕಲ್ಲು ಸಕ್ಕರೆ.. ? ಮೇಲ್ಗೋಟೆಯ ಒಂದು ಕಲ್ಲಿನ ಚರಿತ್ರೆ ಪಾರ್ಟ್ ವನ್](https://www.youtube.com/watch?v=93eM0cveQfU) — Raw caption JSON not fetched
-- [ ] `Dv9qBRI-1T4` | - | - | [ಕಲ್ಲು ಸಕ್ಕರೆ ಪಾರ್ಟ್ 2. ಕಲ್ಔಷಧಿ..!](https://www.youtube.com/watch?v=Dv9qBRI-1T4) — Raw caption JSON not fetched
-- [ ] `xKIwtv4Gt0Y` | - | - | [ಶ್ರಾವಣ ಸಂದೇಶ - Kannada](https://www.youtube.com/watch?v=xKIwtv4Gt0Y) — Raw caption JSON not fetched
-- [ ] `NumEEZO5tkQ` | - | - | [ಪ್ರಶ್ನೆ - ಆರ ದರ್ಶನ..?  ಉತ್ತರ - आर दर्शन । Part 2](https://www.youtube.com/watch?v=NumEEZO5tkQ) — Raw caption JSON not fetched
-- [ ] `n4JiMjVAU0s` | - | - | [ಆರ ದರ್ಶನ..?  ಉತ್ತರ - आर दर्शन । Part 1](https://www.youtube.com/watch?v=n4JiMjVAU0s) — Raw caption JSON not fetched
-- [ ] `Af-AA3AqMHY` | - | - | [ಪ್ರಶ್ನೆ - ಆರ ದರ್ಶನ..?  ಉತ್ತರ - आर दर्शन । Part 3](https://www.youtube.com/watch?v=Af-AA3AqMHY) — Raw caption JSON not fetched
-- [ ] `DuZiEVXS--s` | - | - | [Heartly Message To Travancore Maharaja](https://www.youtube.com/watch?v=DuZiEVXS--s) — Raw caption JSON not fetched
-- [ ] `VJ9Ayrhlba8` | - | - | [ಆಪತ್ಕಾಲ - ಶವಸಂಸ್ಕಾರ - ಮೇಲುಕೋಟೆಯ ಪ್ಲೇಗ್ ನ ದಾರುಣ  ಇತಿಹಾಸ.-](https://www.youtube.com/watch?v=VJ9Ayrhlba8) — Raw caption JSON not fetched
-- [ ] `t5IauCt2WQM` | - | - | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम् -पञ्चमः - अन्तिमोभागः](https://www.youtube.com/watch?v=t5IauCt2WQM) — Raw caption JSON not fetched
-- [ ] `Ha9Qv3BdcLw` | - | - | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम् -चतुर्थः भागः](https://www.youtube.com/watch?v=Ha9Qv3BdcLw) — Raw caption JSON not fetched
-- [ ] `_r6LPwC8SIQ` | - | - | [Madhurakavi Manam - Tamil](https://www.youtube.com/watch?v=_r6LPwC8SIQ) — Raw caption JSON not fetched
-- [ ] `P7WU09f1-6o` | - | - | [Solution for Corona in 1914 - Tamil and Kannada](https://www.youtube.com/watch?v=P7WU09f1-6o) — Raw caption JSON not fetched
-- [ ] `KsPmrc1q5Io` | - | - | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम् - तृतीयः भागः  अपि च श्री सुदर्शन स्वामिनः प्रमुख विषयः](https://www.youtube.com/watch?v=KsPmrc1q5Io) — Raw caption JSON not fetched
-- [ ] `p5O7bEIEeT4` | - | - | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम्  - द्वितीयः भागः](https://www.youtube.com/watch?v=p5O7bEIEeT4) — Raw caption JSON not fetched
-- [ ] `tMxbxWVPCCU` | - | - | [हयग्रीव अष्टोत्तर स्तोत्रम् - व्याख्यानम्  - प्रथमः भागः](https://www.youtube.com/watch?v=tMxbxWVPCCU) — Raw caption JSON not fetched
-- [ ] `FnPV710C8zc` | - | - | [பெருமாள் பல அவதாரங்களை எழுப்பியுள்ளார். தசாவதாராவுக்கு மட்டும் ஏன் மிகவும் முக்கியமானது?](https://www.youtube.com/watch?v=FnPV710C8zc) — Raw caption JSON not fetched
-- [ ] `F9FmgHiqYvw` | - | - | [ಹಯಗ್ರೀವಾಷ್ಟೋತ್ತರ ಸ್ತೋತ್ರ ವ್ಯಾಖ್ಯಾನಕ್ಕೆ ಉಪೋದ್ಘಾತ.-ಹಾಗೂ  ಒಂದೇ  ಶೀರ್ಷಿಕೆಗೆ ಸಿಲುಕದ ಮತ್ತಿನ್ನಷ್ಟು ವಿಷಯಗಳು](https://www.youtube.com/watch?v=F9FmgHiqYvw) — Raw caption JSON not fetched
-- [ ] `ZQN5O2bNEqU` | - | - | [Continuation of the Upanyasam  organised by Yatiraja Mutt on Manavala Mamunigal](https://www.youtube.com/watch?v=ZQN5O2bNEqU) — Raw caption JSON not fetched
-- [ ] `JxEwV-40yI8` | - | - | [Pallavotsavam Vaibhavam  - And a curious Charitram](https://www.youtube.com/watch?v=JxEwV-40yI8) — Raw caption JSON not fetched
-- [ ] `iF8s8V3T9Co` | - | - | [ಯಾವುದು ವಿದ್ಯೆ..? ಹೆಡ್ಡನಿಗೆ ವಿದ್ಯೆ ಬರುವ ದಾರಿ? -  ಹಯಗ್ರೀವ ಚರಿತ್ರೆ (ಹಯಗ್ರೀವ ಹರಟೆ..!)](https://www.youtube.com/watch?v=iF8s8V3T9Co) — Raw caption JSON not fetched
-- [ ] `itWmvQuzAvo` | - | - | [Dhaati Panchakam - part 3](https://www.youtube.com/watch?v=itWmvQuzAvo) — Raw caption JSON not fetched
-- [ ] `CGp8U-2gEww` | - | - | [Dhaati Panchakam - Part 2](https://www.youtube.com/watch?v=CGp8U-2gEww) — Raw caption JSON not fetched
-- [ ] `1lvnmFH-SA4` | - | - | [Sri Ramanuja Mission - Writeup in Sanskrit](https://www.youtube.com/watch?v=1lvnmFH-SA4) — Raw caption JSON not fetched
-- [ ] `esh-snLvWFQ` | - | - | [Kalighoshah Kalki Goshaha](https://www.youtube.com/watch?v=esh-snLvWFQ) — Raw caption JSON not fetched
-- [ ] `ZvKBlu_f9iU` | - | - | [Did Rama Really Take Everyone To Vaikuntha ? did he really go there?](https://www.youtube.com/watch?v=ZvKBlu_f9iU) — Raw caption JSON not fetched
-- [ ] `SL5FVG2aTO0` | - | - | [Srimad Rangam Jayatu Paramam  - Jeeyar's title Deshika Deshikan](https://www.youtube.com/watch?v=SL5FVG2aTO0) — Raw caption JSON not fetched
-- [ ] `pUWzgpENNyY` | - | - | [Manavalamamuni  Mantravadam  - 1](https://www.youtube.com/watch?v=pUWzgpENNyY) — Raw caption JSON not fetched
-- [ ] `-uzlz4V9tH4` | - | - | [Manavalamamuni - Mantravadam  Part 2](https://www.youtube.com/watch?v=-uzlz4V9tH4) — Raw caption JSON not fetched
-- [ ] `6-OBmEDOwOw` | - | - | [பழம் - தோல் - ரசம் - Fruit - Skin and Juice](https://www.youtube.com/watch?v=6-OBmEDOwOw) — Raw caption JSON not fetched
-- [ ] `hzhELA5u65k` | - | - | [Kamalamani Malai - தாமரை விதைகள் ஆபரணம்](https://www.youtube.com/watch?v=hzhELA5u65k) — Raw caption JSON not fetched
-- [ ] `bQvQobitPmo` | - | - | [संस्कृतसाहित्यस्य अलंकारशास्त्रम - काव्यशास्त्रं - कश्चन विषयः ।](https://www.youtube.com/watch?v=bQvQobitPmo) — Raw caption JSON not fetched
-- [ ] `gnsRYK8bvdU` | - | - | [Sahasranaamatatvam](https://www.youtube.com/watch?v=gnsRYK8bvdU) — Raw caption JSON not fetched
-- [ ] `FM47J9cR8ss` | - | - | [कोरोना व्युत्पत्तिः - राष्ट्रशासनम - Corona Vyutpattih](https://www.youtube.com/watch?v=FM47J9cR8ss) — Raw caption JSON not fetched
-- [ ] `_73H0awVOwM` | - | - | [Poonaikki Ettanai Kaal...?](https://www.youtube.com/watch?v=_73H0awVOwM) — Raw caption JSON not fetched
-- [ ] `pBUU7veeRlI` | - | - | [Corona Hindi Ghajal](https://www.youtube.com/watch?v=pBUU7veeRlI) — Raw caption JSON not fetched
-- [ ] `Y1mgGorJfe8` | - | - | [ಗೋಷ್ಠಿ ರಾಗ - ಯದುಕುಲ ಕಾಂಭೋದಿ](https://www.youtube.com/watch?v=Y1mgGorJfe8) — Raw caption JSON not fetched
-- [ ] `6rogdpaAljA` | - | - | [Chellappillai - Koil manavaala maamunigal](https://www.youtube.com/watch?v=6rogdpaAljA) — Raw caption JSON not fetched
-- [ ] `2Do87NCPDGg` | - | - | [Yatindrapravanargal - Naagam teduhira nidhi](https://www.youtube.com/watch?v=2Do87NCPDGg) — Raw caption JSON not fetched
-- [ ] `M7kPexDwpuw` | - | - | [Srivaishnavanukku Mukhyamaanadu](https://www.youtube.com/watch?v=M7kPexDwpuw) — Raw caption JSON not fetched
-- [ ] `ZwOMB9p2wy4` | - | - | [Sri Bhashyattil - Shaarve Tavanerikku](https://www.youtube.com/watch?v=ZwOMB9p2wy4) — Raw caption JSON not fetched
-- [ ] `M8OJmTWuEZE` | - | - | [ಎರಡು ಹಿಂದಾಯಿತು ಒಂದು ಮುಂದಾಯಿತು  - ಹೊಸನೀರು ಬಂದು ಹಳೆಯನೀರು ಹೋಯಿತು](https://www.youtube.com/watch?v=M8OJmTWuEZE) — Raw caption JSON not fetched
-- [ ] `0XMRx0XxQcM` | - | - | [श्रीरामशर्मास्वामिनः विरचितं नारायणपञ्चकं](https://www.youtube.com/watch?v=0XMRx0XxQcM) — Raw caption JSON not fetched
-- [ ] `DAQhZ9TMuo8` | - | - | [ಯಾರು ಯಾರು ಶ್ರೀವೈಷ್ಣವರಾಗಬಯಸುವಿರಿ ?](https://www.youtube.com/watch?v=DAQhZ9TMuo8) — Raw caption JSON not fetched
-- [ ] `Kzcm3WMuxzc` | - | - | [ಶ್ರೀ ಮಣವಾಳ ಮಾಮುನಿಗಳ ಜೀವನವೃತ್ತ - ವ್ಯಕ್ತಿ ಚಿತ್ರಣ](https://www.youtube.com/watch?v=Kzcm3WMuxzc) — Raw caption JSON not fetched
-- [ ] `DfjvQ8ZyYDU` | - | - | [ಕೋಯಿಲ್ ಮಣವಾಳಮಾಮುನಿಗಳ ಪರಿಚಯ -  ಭೂಮಿಕೆ](https://www.youtube.com/watch?v=DfjvQ8ZyYDU) — Raw caption JSON not fetched
-- [ ] `RHpAXoqdDh8` | - | - | [ಭಗವದ್ರಾಮಾನುಜಾಚಾರ್ಯರ ಚರಿತ್ರೆಯ ಪ್ರಮುಖ ಅಂಶಗಳು.](https://www.youtube.com/watch?v=RHpAXoqdDh8) — Raw caption JSON not fetched
-- [ ] `A1AKThQyqGo` | - | - | [ನಾಮಮಂತ್ರ ವಿಜ್ಞಾನ  - ಪರಿಶಿಷ್ಟದ ರೀತಿಯಲ್ಲಿ ಕೊನೆಯ ಮಾತು](https://www.youtube.com/watch?v=A1AKThQyqGo) — Raw caption JSON not fetched
-- [ ] `hvDxW3v7uUU` | - | - | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 4](https://www.youtube.com/watch?v=hvDxW3v7uUU) — Raw caption JSON not fetched
-- [ ] `vZtlavbtGEo` | - | - | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 3](https://www.youtube.com/watch?v=vZtlavbtGEo) — Raw caption JSON not fetched
-- [ ] `IPb5wTII6gI` | - | - | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 2](https://www.youtube.com/watch?v=IPb5wTII6gI) — Raw caption JSON not fetched
-- [ ] `CAF5XctThy8` | - | - | [ಭಾರತದ ಇತಿಹಾಸ  - ಭಾರತೀಯ ಇತಿಹಾಸ  Part - 1](https://www.youtube.com/watch?v=CAF5XctThy8) — Raw caption JSON not fetched
-- [ ] `XA8BwgUZiHw` | - | - | [ಕಾಶ್ಮೀರದ ಶಾರದಾಪೀಠವನ್ನು ಪುನರ್ಪ್ರತಿಷ್ಠೆ ಮಾಡಿದರೆ?  - A solution for Kashmir](https://www.youtube.com/watch?v=XA8BwgUZiHw) — Raw caption JSON not fetched
-- [ ] `71rxCcwGQwQ` | - | - | [ನಮ್ಮ ಯಗ್ಗಮ್ಮನ  (ಯದುಗಿರಿಯಮ್ಮನ)  ಒಂದು ವಿಶೇಷ ಶ್ಲೋಕಾರ್ಥ - யதுகிரி நாச்சியார் - ஒரு சிறப்பு ஸ்லோகம்](https://www.youtube.com/watch?v=71rxCcwGQwQ) — Raw caption JSON not fetched
-- [ ] `m5lh_Poitog` | - | - | [बाली द्वीप लब्धम्  - अक्षर रामायणं  - ಇಂಡೋನೇಶಿಯಾದ ಬಾಲೀ ದ್ವೀಪದಲ್ಲಿ ಸಿಕ್ಕ ಅಕ್ಷರ ರಾಮಾಯಣ](https://www.youtube.com/watch?v=m5lh_Poitog) — Raw caption JSON not fetched
-- [ ] `yKKB91azZB0` | - | - | [धर्म सूक्ष्म  - ಬ್ರಾಹ್ಮಣರು ಗಮನಿಸಬೇಕಾದ ಒಂದು ಧರ್ಮ ಸೂಕ್ಷ್ಮ](https://www.youtube.com/watch?v=yKKB91azZB0) — Raw caption JSON not fetched
-- [ ] `YZCFoX3CFpM` | - | - | [Vaachanam -  नाममन्त्र विज्ञानं (of Vishnu Sahasranamam Writtern By Areyar Swamy)](https://www.youtube.com/watch?v=YZCFoX3CFpM) — Raw caption JSON not fetched
-- [ ] `JhaZgTKP1rY` | - | - | [ಕೋರೋನಾ ಲಾವಣಿ - Corona Lavani -](https://www.youtube.com/watch?v=JhaZgTKP1rY) — Raw caption JSON not fetched
-- [ ] `PH1z-Lg6gK0` | - | - | [ಸಂಸ್ಕೃತದಲ್ಲಿ ಹಿತ್ತಲ ಸಾಹಿತ್ಯ  -  ಕಗ್ಗದ ಗುಂಡಪ್ಪನವರೊಂದಿಗಿನ ಸನ್ನಿವೇಶ - ಅನಂತಮೂರ್ತಿಗೆ ಪತ್ರ](https://www.youtube.com/watch?v=PH1z-Lg6gK0) — Raw caption JSON not fetched
-- [ ] `Ol1EvjH8eBg` | - | - | [Praarthana Panchakam - Saaram -  பிரார்த்தனா பஞ்சகம் - பொருள் -  ಪ್ರಾರ್ಥನಾ ಪಂಚಕ ಸಾರ](https://www.youtube.com/watch?v=Ol1EvjH8eBg) — Raw caption JSON not fetched
-- [ ] `jOQZ94nKgXg` | - | - | [ಆಚಾರ್ಯ ಲಕ್ಷಣ  - Acharya Lakshana - Kannada](https://www.youtube.com/watch?v=jOQZ94nKgXg) — Raw caption JSON not fetched
-- [ ] `RVPEURISdHI` | - | - | [Introduction -  नाममन्त्र विज्ञानं (of Vishnu Sahasranamam Writtern By Areyar Swamy)](https://www.youtube.com/watch?v=RVPEURISdHI) — Raw caption JSON not fetched
-- [ ] `VH3SdosKrAA` | - | - | [ಏಕಾಂಗಿ ನಾನಲ್ಲ- ಏಕಾಂತವೆನಗಿಲ್ಲ - ಲೋಕನಾಯಕ ಎನ್ನ ಹೃದಯದೊಳಿರಲು](https://www.youtube.com/watch?v=VH3SdosKrAA) — Raw caption JSON not fetched
-- [ ] `-i8FSjSeIsg` | - | - | [Yaadavagiri Maahaatmyam - 11 - Tamil](https://www.youtube.com/watch?v=-i8FSjSeIsg) — Raw caption JSON not fetched
-- [ ] `yacodHO8gGA` | - | - | [Maharaja Jayachamendra Wodeyar's Guru - Periya Swami Tirumalacharys's Lessons -  Anyaya Panchakam](https://www.youtube.com/watch?v=yacodHO8gGA) — Raw caption JSON not fetched
-- [ ] `bt6YuV641_c` | - | - | [Who is Bhagavan Vedavyasa Maharshi? Watch - tamil](https://www.youtube.com/watch?v=bt6YuV641_c) — Raw caption JSON not fetched
-- [ ] `qM8b5JkOaM4` | - | - | [Yaadavagiri Maahaatmyam  - 10 - Tamil](https://www.youtube.com/watch?v=qM8b5JkOaM4) — Raw caption JSON not fetched
-- [ ] `Ga-5rzKznmk` | - | - | [ರಾಮಾನುಜಾಚಾರ್ಯರ ಕೊನೆಯ ಮಾತುಗಳು - ಮಣವಾಳ ಮಾಮುನಿಗಳ ತಿರುನಾರಾಣಪುರದ ನಿಷ್ಠೆ ಮತ್ತು ದೇಶಿಕರ ಜೊತೆಗಿನ ಸಂಬಂಧ](https://www.youtube.com/watch?v=Ga-5rzKznmk) — Raw caption JSON not fetched
-- [ ] `Fyhvvz-br7s` | - | - | [Yaadavagiri Maahaatmyam  - 9 - Tamil](https://www.youtube.com/watch?v=Fyhvvz-br7s) — Raw caption JSON not fetched
-- [ ] `0mJlhDhcqh4` | - | - | [Sanskrit's influence on Regional Languages - in Sanskrit](https://www.youtube.com/watch?v=0mJlhDhcqh4) — Raw caption JSON not fetched
-- [ ] `AJ_MhjHvp6c` | - | - | [Srivaishnava Rahasya Trayam](https://www.youtube.com/watch?v=AJ_MhjHvp6c) — Raw caption JSON not fetched
-- [ ] `8Iy4tchIsbA` | - | - | [ಕಾಫಿಯಿಂದೆತ್ತಲಿಗೋ ..!   - ಯದುಗಿರಿಕಾಫಿಚರಿತಂ -  यदुगिरिकाफिचरितं - யதுகிரி காப்பி வரலாறு](https://www.youtube.com/watch?v=8Iy4tchIsbA) — Raw caption JSON not fetched
-- [ ] `2yGLEX_TS7M` | - | - | [ತಿರುಮಂತ್ರ - ಪ್ರಾಣಾಯಾಮ ಪದ್ಧತಿ](https://www.youtube.com/watch?v=2yGLEX_TS7M) — Raw caption JSON not fetched
-- [ ] `8lPQhmmG55Y` | - | - | [Prashnottara maalikaa - Prapatti in bhagavadgeetaa](https://www.youtube.com/watch?v=8lPQhmmG55Y) — Raw caption JSON not fetched
-- [ ] `jrbWUoTP1aw` | - | - | [Yaadavagiri Maahaatmyam  8 - Tamil](https://www.youtube.com/watch?v=jrbWUoTP1aw) — Raw caption JSON not fetched
-- [ ] `ezmahnhl4pU` | - | - | [Prashnottara Malikaa - Answer to Srimushnam Swami - Sanskrit - Mokshanam](https://www.youtube.com/watch?v=ezmahnhl4pU) — Raw caption JSON not fetched
-- [ ] `gDzo-7rKzak` | - | - | [Yadavagiri Maahaatmyam 6- Tamil](https://www.youtube.com/watch?v=gDzo-7rKzak) — Raw caption JSON not fetched
-- [ ] `BxXCQxzAmUo` | - | - | [Yadavagiri Maahaatmyam 7 - Tamil](https://www.youtube.com/watch?v=BxXCQxzAmUo) — Raw caption JSON not fetched
-- [ ] `tk64GFrb7bY` | - | - | [Yadavagiri Mahatmyam  - 5 - Tamil](https://www.youtube.com/watch?v=tk64GFrb7bY) — Raw caption JSON not fetched
-- [ ] `DIBE21hxxVQ` | - | - | [மந்திர ரத்னம் -  முன்னுரை - Thirumantram - Introduction](https://www.youtube.com/watch?v=DIBE21hxxVQ) — Raw caption JSON not fetched
-- [ ] `aOHlLEOEIxA` | - | - | [Yadavagiri Maahatmyam 4 - Tamil](https://www.youtube.com/watch?v=aOHlLEOEIxA) — Raw caption JSON not fetched
-- [ ] `iPlo-wor9E4` | - | - | [Yadavagiri Maahaatmyam 3 - Tamil  - Insights on Saaligrama Shila and Saaligramas](https://www.youtube.com/watch?v=iPlo-wor9E4) — Raw caption JSON not fetched
-- [ ] `j7WIJNOhVWk` | - | - | [ನಾವೇ ಬ್ರಾಹ್ಮಣರು - ನಾವೂ ಬ್ರಾಹ್ಮಣರು](https://www.youtube.com/watch?v=j7WIJNOhVWk) — Raw caption JSON not fetched
-- [ ] `nwRhhFczKnE` | - | - | [ಉಭಯವೇದಾಂತದಲ್ಲಿ ಯಾವುದು ಮುಖ್ಯ ?](https://www.youtube.com/watch?v=nwRhhFczKnE) — Raw caption JSON not fetched
-- [ ] `g06wda37kQQ` | - | - | [ಅಯ್ಯೋ ಪಾಪ - ತಬ್ಬಲಿ(ಕಿ)ಗಳು. ಒಂದು ಚಿಕ್ಕ ಲೇಖನ.  -](https://www.youtube.com/watch?v=g06wda37kQQ) — Raw caption JSON not fetched
-- [ ] `zC7GpFwOAGA` | - | - | [विशिष्टाद्वैत गुरवः](https://www.youtube.com/watch?v=zC7GpFwOAGA) — Raw caption JSON not fetched
-- [ ] `14corU4fX-o` | - | - | [ರಾಮಾಯಣದ ಪರಿಹಾರಗಳು ಕೊರೋನಾಗೂ ಅನ್ವಯವೇ?](https://www.youtube.com/watch?v=14corU4fX-o) — Raw caption JSON not fetched
-- [ ] `b09qrXefBaU` | - | - | [ಇರುವುದು ಒಬ್ಬನೇ ಭಗವಂತನು - Tamil - Bhagavaan iruppathu oruvane](https://www.youtube.com/watch?v=b09qrXefBaU) — Raw caption JSON not fetched
-- [ ] `iAnBoLhSG-M` | - | - | [ಶಂಕರಭಗವತ್ಪಾದರು ಉಪದೇಶಿಸಿದುದು ಶ್ರೀವೈಷ್ಣವ ತತ್ವವೇ ?](https://www.youtube.com/watch?v=iAnBoLhSG-M) — Raw caption JSON not fetched
-- [ ] `MZ138SzgiIg` | - | - | [Aspects of Bhagavadgeetaa - Episode 3](https://www.youtube.com/watch?v=MZ138SzgiIg) — Raw caption JSON not fetched
-- [ ] `AUtROuXrR_4` | - | - | [Aspects of Bhagavadgeetaa - Episode 2](https://www.youtube.com/watch?v=AUtROuXrR_4) — Raw caption JSON not fetched
-- [ ] `NdRgrKgVQW0` | - | - | [Vidvatkaviratnam Areyar Srirama Sharma Swami  - Interview Compilation](https://www.youtube.com/watch?v=NdRgrKgVQW0) — Raw caption JSON not fetched
-- [ ] `1qUQwUXEiDM` | - | - | [Aspects of Bhagavadgeetaa - Introduction - Kannada - By Areyar Sriramasharma Swami](https://www.youtube.com/watch?v=1qUQwUXEiDM) — Raw caption JSON not fetched
-- [ ] `mVKw8R8-rOc` | - | - | [Yadavagiri Maahaatmyam 2- Tamil  - By Sri Areyar Srirama Sharma Swami](https://www.youtube.com/watch?v=mVKw8R8-rOc) — Raw caption JSON not fetched
-- [ ] `H_5YIyTGZkg` | - | - | [Yadavagiri Maahaatmyam 1- Tamil  - By Sri Areyar Srirama Sharma Swami](https://www.youtube.com/watch?v=H_5YIyTGZkg) — Raw caption JSON not fetched
-- [ ] `MHSdIQD4YLA` | - | - | [Solution for corona virus as per Vedas - कोरोना के लिये वेदों मे कही गयी समाधान -  Srirama Sharmaji](https://www.youtube.com/watch?v=MHSdIQD4YLA) — Raw caption JSON not fetched
-- [ ] `YmcVPOjbW_s` | - | - | [Geography - a brief walkthrough](https://www.youtube.com/watch?v=YmcVPOjbW_s) — Raw caption JSON not fetched
-- [ ] `x4yovGO7LZ0` | - | - | [ಪ್ರಶಸ್ತಿಗಳೂ ಸನ್ಮಾನಗಳೂ - Vidwan Areyar Srirama Sharma Ji](https://www.youtube.com/watch?v=x4yovGO7LZ0) — Raw caption JSON not fetched
-- [ ] `joJpBnxoNkc` | - | - | [Vyasa - Tridandi Sanyasi](https://www.youtube.com/watch?v=joJpBnxoNkc) — Raw caption JSON not fetched
-- [ ] `XxfPWFpRX_k` | - | - | [XxfPWFpRX_k](https://www.youtube.com/watch?v=XxfPWFpRX_k) — Raw caption JSON not fetched
-- [ ] `vhLi96TOHoc` | - | - | [vhLi96TOHoc](https://www.youtube.com/watch?v=vhLi96TOHoc) — Raw caption JSON not fetched
-- [ ] `JbVK6LngEcA` | - | - | [JbVK6LngEcA](https://www.youtube.com/watch?v=JbVK6LngEcA) — Raw caption JSON not fetched
-- [ ] `eGgnuglDbM4` | - | - | [eGgnuglDbM4](https://www.youtube.com/watch?v=eGgnuglDbM4) — Raw caption JSON not fetched
-- [ ] `CZ9EQv45SCw` | - | - | [CZ9EQv45SCw](https://www.youtube.com/watch?v=CZ9EQv45SCw) — Raw caption JSON not fetched
-- [ ] `3MDw6jfMJQw` | - | - | [3MDw6jfMJQw](https://www.youtube.com/watch?v=3MDw6jfMJQw) — Raw caption JSON not fetched
-- [ ] `pHYPeCBhFUM` | - | - | [pHYPeCBhFUM](https://www.youtube.com/watch?v=pHYPeCBhFUM) — Raw caption JSON not fetched
+
+## Transcripts disabled on YouTube (18)
+
+- [ ] `ezmahnhl4pU` | - | 16:33 | [Prashnottara Malikaa - Answer to Srimushnam Swami - Sanskrit - Mokshanam](https://www.youtube.com/watch?v=ezmahnhl4pU) — TranscriptsDisabled
+- [ ] `gDzo-7rKzak` | - | 1:21:17 | [Yadavagiri Maahaatmyam 6- Tamil](https://www.youtube.com/watch?v=gDzo-7rKzak) — TranscriptsDisabled
+- [ ] `BxXCQxzAmUo` | - | 1:19:27 | [Yadavagiri Maahaatmyam 7 - Tamil](https://www.youtube.com/watch?v=BxXCQxzAmUo) — TranscriptsDisabled
+- [ ] `tk64GFrb7bY` | - | 1:11:09 | [Yadavagiri Mahatmyam  - 5 - Tamil](https://www.youtube.com/watch?v=tk64GFrb7bY) — TranscriptsDisabled
+- [ ] `DIBE21hxxVQ` | - | 37:46 | [மந்திர ரத்னம் -  முன்னுரை - Thirumantram - Introduction](https://www.youtube.com/watch?v=DIBE21hxxVQ) — TranscriptsDisabled
+- [ ] `aOHlLEOEIxA` | - | 1:14:55 | [Yadavagiri Maahatmyam 4 - Tamil](https://www.youtube.com/watch?v=aOHlLEOEIxA) — TranscriptsDisabled
+- [ ] `iPlo-wor9E4` | - | 1:04:16 | [Yadavagiri Maahaatmyam 3 - Tamil  - Insights on Saaligrama Shila and Saaligramas](https://www.youtube.com/watch?v=iPlo-wor9E4) — TranscriptsDisabled
+- [ ] `nwRhhFczKnE` | - | 4:21 | [ಉಭಯವೇದಾಂತದಲ್ಲಿ ಯಾವುದು ಮುಖ್ಯ ?](https://www.youtube.com/watch?v=nwRhhFczKnE) — TranscriptsDisabled
+- [ ] `zC7GpFwOAGA` | - | 5:01 | [विशिष्टाद्वैत गुरवः](https://www.youtube.com/watch?v=zC7GpFwOAGA) — TranscriptsDisabled
+- [ ] `14corU4fX-o` | - | 9:10 | [ರಾಮಾಯಣದ ಪರಿಹಾರಗಳು ಕೊರೋನಾಗೂ ಅನ್ವಯವೇ?](https://www.youtube.com/watch?v=14corU4fX-o) — TranscriptsDisabled
+- [ ] `MZ138SzgiIg` | - | 19:56 | [Aspects of Bhagavadgeetaa - Episode 3](https://www.youtube.com/watch?v=MZ138SzgiIg) — TranscriptsDisabled
+- [ ] `AUtROuXrR_4` | - | 25:16 | [Aspects of Bhagavadgeetaa - Episode 2](https://www.youtube.com/watch?v=AUtROuXrR_4) — TranscriptsDisabled
+- [ ] `NdRgrKgVQW0` | - | 1:37:33 | [Vidvatkaviratnam Areyar Srirama Sharma Swami  - Interview Compilation](https://www.youtube.com/watch?v=NdRgrKgVQW0) — TranscriptsDisabled
+- [ ] `1qUQwUXEiDM` | - | 12:06 | [Aspects of Bhagavadgeetaa - Introduction - Kannada - By Areyar Sriramasharma Swami](https://www.youtube.com/watch?v=1qUQwUXEiDM) — TranscriptsDisabled
+- [ ] `H_5YIyTGZkg` | - | 1:19:29 | [Yadavagiri Maahaatmyam 1- Tamil  - By Sri Areyar Srirama Sharma Swami](https://www.youtube.com/watch?v=H_5YIyTGZkg) — TranscriptsDisabled
+- [ ] `MHSdIQD4YLA` | - | 4:54 | [Solution for corona virus as per Vedas - कोरोना के लिये वेदों मे कही गयी समाधान -  Srirama Sharmaji](https://www.youtube.com/watch?v=MHSdIQD4YLA) — TranscriptsDisabled
+- [ ] `YmcVPOjbW_s` | - | 22:42 | [Geography - a brief walkthrough](https://www.youtube.com/watch?v=YmcVPOjbW_s) — TranscriptsDisabled
+- [ ] `x4yovGO7LZ0` | - | 10:07 | [ಪ್ರಶಸ್ತಿಗಳೂ ಸನ್ಮಾನಗಳೂ - Vidwan Areyar Srirama Sharma Ji](https://www.youtube.com/watch?v=x4yovGO7LZ0) — TranscriptsDisabled
 
